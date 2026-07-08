@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Purchase Order PO-20260707-13</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #1f2937;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 40px;
+        }
+        .po-container {
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid #e5e7eb;
+            padding: 30px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+        }
+        .po-header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        .po-header h1 {
+            color: #1e293b;
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: -0.5px;
+        }
+        .company-details {
+            text-align: right;
+            font-size: 13px;
+            color: #4b5563;
+        }
+        .po-meta {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .meta-card {
+            background-color: #f9fafb;
+            border: 1px solid #f3f4f6;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        .meta-card h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #4b5563;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .meta-card p {
+            margin: 4px 0;
+            font-size: 14px;
+        }
+        table.po-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        table.po-table th {
+            background-color: #1e293b;
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 600;
+            text-align: left;
+            padding: 10px;
+        }
+        table.po-table td {
+            border-bottom: 1px solid #e5e7eb;
+            padding: 12px 10px;
+            font-size: 14px;
+        }
+        .total-box {
+            float: right;
+            width: 300px;
+            margin-bottom: 30px;
+        }
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+        .grand-total {
+            font-weight: bold;
+            font-size: 16px;
+            border-top: 2px solid #1e293b;
+            padding-top: 10px;
+            color: #0284c7;
+        }
+        .po-footer {
+            clear: both;
+            border-top: 1px solid #e5e7eb;
+            padding-top: 20px;
+            margin-top: 40px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+        .po-signature {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+        }
+        .sig-line {
+            width: 200px;
+            border-top: 1px solid #1f2937;
+            text-align: center;
+            padding-top: 5px;
+            font-size: 13px;
+        }
+        @media print {
+            body { padding: 0; }
+            .po-container { border: none; box-shadow: none; padding: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="po-container">
+        <div class="po-header">
+            <div>
+                <h1>BUILDSMART CONSTRUCTIONS</h1>
+                <p style="margin: 4px 0; color:#6b7280; font-size:14px;">Material Procurement Department</p>
+            </div>
+            <div class="company-details">
+                <p><strong>PO Number:</strong> PO-20260707-13</p>
+                <p><strong>Date:</strong> 2026-07-07</p>
+                <p><strong>Project:</strong> Bridge Construction Project A</p>
+            </div>
+        </div>
+        
+        <div class="po-meta">
+            <div class="meta-card">
+                <h3>Supplier Details</h3>
+                <p><strong>Global Steel India Ltd</strong></p>
+                <p>Type: Overseas Supplier</p>
+                <p>Availability: 2-Week Lead Time</p>
+                <p>Warranty: 24 Months</p>
+            </div>
+            <div class="meta-card">
+                <h3>Delivery & Payment Terms</h3>
+                <p><strong>Delivery Due Date:</strong> 2026-07-27</p>
+                <p><strong>Payment Terms:</strong> Net 30 Days</p>
+                <p><strong>Approval Authority:</strong> tashen</p>
+                <p><strong>Status:</strong> Approved & Issued</p>
+            </div>
+        </div>
+        
+        <table class="po-table">
+            <thead>
+                <tr>
+                    <th>Material ID</th>
+                    <th>Material Name & Specification</th>
+                    <th>Unit</th>
+                    <th>Quantity</th>
+                    <th style="text-align: right;">Unit Price</th>
+                    <th style="text-align: right;">Total Landed Cost</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center;">1</td>
+                    <td>
+                        <strong>High-Tensile Steel Rebar</strong><br>
+                        <span style="font-size: 12px; color: #6b7280;">Grade 500 deform bars</span>
+                    </td>
+                    <td>Tons</td>
+                    <td style="text-align: center;">50</td>
+                    <td style="text-align: right;">Rs. 160,000.00</td>
+                    <td style="text-align: right;">Rs. 8,700,000.00</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="total-box">
+            <div class="total-row">
+                <span>Subtotal (Qty x Price):</span>
+                <span>Rs. 8,000,000.00</span>
+            </div>
+            <div class="total-row">
+                <span>International Duties & Shipping:</span>
+                <span>Rs. 0.00</span>
+            </div>
+            <div class="total-row">
+                <span>Tax Amount:</span>
+                <span>Rs. 0.00</span>
+            </div>
+            <div class="total-row">
+                <span>Discounts:</span>
+                <span>- Rs. 0.00</span>
+            </div>
+            <div class="total-row grand-total">
+                <span>GRAND TOTAL (DDP):</span>
+                <span>Rs. 8,700,000.00</span>
+            </div>
+        </div>
+        
+        <div class="po-signature">
+            <div>
+                <p>Prepared By</p>
+                <div class="sig-line" style="margin-top: 40px;">Quantity Surveyor</div>
+            </div>
+            <div>
+                <p>Approved By</p>
+                <div class="sig-line" style="margin-top: 40px;">tashen (Project Manager)</div>
+            </div>
+        </div>
+        
+        <div class="po-footer">
+            <p><strong>Terms and Conditions:</strong></p>
+            <p>1. The material must be delivered strictly on or before the specified delivery due date: 2026-07-27.</p>
+            <p>2. Payment will be processed within the agreed terms: Net 30 Days.</p>
+            <p>3. Goods found defective or not conforming to specification will be returned at supplier's expense.</p>
+        </div>
+    </div>
+</body>
+</html>
